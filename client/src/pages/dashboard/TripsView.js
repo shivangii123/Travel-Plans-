@@ -388,7 +388,6 @@ const TripsView = () => {
               buttonText="Plan Your First Trip"
               onClick={() => setOpen(true)}
             />
-            
           </Grid>
         )}
       </Grid>
